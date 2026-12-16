@@ -1,0 +1,6 @@
+# Used by the Wokwi VS Code extension and wokwi-cli (not needed on wokwi.com).
+# Run build.ps1 first: it creates build/sketch.ino.bin and build/sketch.ino.elf.
+[wokwi]
+version = 1
+firmware = 'build/sketch.ino.bin'
+elf = 'build/sketch.ino.elf'
